@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ansh & Riley Full-Stack Template
 
 This is a full-stack template project for Software Composers to create  applications with AI.
@@ -13,3 +14,6 @@ This doesn't really matter, but is useful for the AI to understand more about th
 - TailwindCSS
 - Firebase Auth, Storage, and Database
 - Multiple AI endpoints including OpenAI, Anthropic, and Replicate using Vercel's AI SDK
+=======
+# Alex-Cursor-BRD-messing
+>>>>>>> a1f5a09d85642be59e1f9a3e67d81c907fb3d988
